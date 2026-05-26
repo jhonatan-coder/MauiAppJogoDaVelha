@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppJogoDaVelha.MainPage">
+    <ContentPage.Background>
+        <LinearGradientBrush StartPoint="0,1" EndPoint="1,0">
+            <GradientStop Color="Purple" Offset="0.25" />
+            <GradientStop Color="DeepSkyBlue" Offset="1.1" />
+        </LinearGradientBrush>
+    </ContentPage.Background>
+
+    <ContentPage.Resources><!--// Define um estilo para os botões do jogo da velha-->
+        <Style TargetType="Button">
+            <Setter Property="BackgroundColor" Value="Transparent"/><!--// Define a cor de fundo dos botões como transparente-->
+            <Setter Property="CornerRadius" Value="15"/><!--// Define o raio das bordas dos botões para 15, dando um visual arredondado-->
+            <Setter Property="TextColor" Value="White"/><!--// Define a cor do texto dos botões como branco-->
+            <Setter Property="FontSize" Value="80"/><!--// Define o tamanho da fonte dos botões para 80, tornando os símbolos "X" e "O" grandes e visíveis-->
+            <Setter Property="BorderWidth" Value="2"/><!--// Define a largura da borda dos botões para 2, criando uma borda visível ao redor dos botões-->
+            <Setter Property="BorderColor" Value="White"/><!--// Define a cor da borda dos botões como branco, combinando com a cor do texto e criando um contraste visual-->
+        </Style>
+    </ContentPage.Resources>
+    
+    <Grid RowDefinitions="*,*,*,*,*,*" 
+          ColumnDefinitions="*,*,*"
+          ColumnSpacing="10"
+          RowSpacing="10"
+          Margin="10"> <!--// Define uma grade com 4 linhas e 3 colunas, onde a primeira linha é usada para o título do jogo e as outras três linhas são usadas para os botões do jogo da velha. O espaçamento entre as colunas e as linhas é definido como 10, e a margem ao redor da grade também é definida como 10.-->
+        <Label Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="3" Text="Jogo da Velha" FontSize="24"/><!--// Define um rótulo que ocupa a primeira linha da grade, centralizado horizontalmente, com o texto "Jogo da Velha" e um tamanho de fonte de 24-->
+        <Label Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="3" Text="Pontuação:" FontSize="18"/>
+        <Label x:Name="lblPontosX" Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="3" Text="X: 0" FontSize="16"/>
+        <Label x:Name="lblPontosO" Grid.Row="2" Grid.Column="2" Grid.ColumnSpan="3" Text="O: 0" FontSize="16"/>
+        
+        <Button x:Name="btn10" Grid.Row="3" Grid.Column="0" Text="" Clicked="Button_Clicked"/>
+        <Button x:Name="btn11" Grid.Row="3" Grid.Column="1" Text="" Clicked="Button_Clicked"/>
+        <Button x:Name="btn12" Grid.Row="3" Grid.Column="2" Text="" Clicked="Button_Clicked"/>
+        
+        <Button x:Name="btn20" Grid.Row="4" Grid.Column="0" Text="" Clicked="Button_Clicked"/>
+        <Button x:Name="btn21" Grid.Row="4" Grid.Column="1" Text="" Clicked="Button_Clicked"/>
+        <Button x:Name="btn22" Grid.Row="4" Grid.Column="2" Text="" Clicked="Button_Clicked"/>
+        
+        <Button x:Name="btn30" Grid.Row="5" Grid.Column="0" Text="" Clicked="Button_Clicked"/>
+        <Button x:Name="btn31" Grid.Row="5" Grid.Column="1" Text="" Clicked="Button_Clicked"/>
+        <Button x:Name="btn32" Grid.Row="5" Grid.Column="2" Text="" Clicked="Button_Clicked"/>
+
+    </Grid>
+   
+</ContentPage>
